@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#FAF8F5"/>
+<!-- deep-skin-frame -->
+<path d="M 40 18 Q 800 78 1560 18" fill="none" stroke="#CA8A04" stroke-width="2"/><path d="M 40 882 Q 800 822 1560 882" fill="none" stroke="#CA8A04" stroke-width="2"/><circle cx="40" cy="18" r="5" fill="#CA8A04"/><circle cx="1560" cy="18" r="5" fill="#CA8A04"/><circle cx="800" cy="48" r="4" fill="#14532D"/>
+<path d="M 40 18 Q 800 78 1560 18" fill="none" stroke="#CA8A04" stroke-width="2"/><path d="M 40 882 Q 800 822 1560 882" fill="none" stroke="#CA8A04" stroke-width="2"/><circle cx="40" cy="18" r="5" fill="#CA8A04"/><circle cx="1560" cy="18" r="5" fill="#CA8A04"/><circle cx="800" cy="48" r="4" fill="#14532D"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#CA8A04">FIG 03.2 — CATENARY GRID · SPECIMEN</text>
+<path d="M 120 180 Q 800 250 1480 180" fill="none" stroke="#14532D" stroke-width="1" opacity="0.12"/>
+<circle cx="120" cy="180" r="4" fill="#CA8A04" opacity="0.5"/>
+<circle cx="1480" cy="180" r="4" fill="#CA8A04" opacity="0.5"/>
+<path d="M 120 310 Q 800 380 1480 310" fill="none" stroke="#14532D" stroke-width="1" opacity="0.12"/>
+<circle cx="120" cy="310" r="4" fill="#CA8A04" opacity="0.5"/>
+<circle cx="1480" cy="310" r="4" fill="#CA8A04" opacity="0.5"/>
+<path d="M 120 440 Q 800 510 1480 440" fill="none" stroke="#14532D" stroke-width="1" opacity="0.12"/>
+<circle cx="120" cy="440" r="4" fill="#CA8A04" opacity="0.5"/>
+<circle cx="1480" cy="440" r="4" fill="#CA8A04" opacity="0.5"/>
+<path d="M 120 570 Q 800 640 1480 570" fill="none" stroke="#14532D" stroke-width="1" opacity="0.12"/>
+<circle cx="120" cy="570" r="4" fill="#CA8A04" opacity="0.5"/>
+<circle cx="1480" cy="570" r="4" fill="#CA8A04" opacity="0.5"/>
+<path d="M 120 700 Q 800 770 1480 700" fill="none" stroke="#14532D" stroke-width="1" opacity="0.12"/>
+<circle cx="120" cy="700" r="4" fill="#CA8A04" opacity="0.5"/>
+<circle cx="1480" cy="700" r="4" fill="#CA8A04" opacity="0.5"/>
+<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#4A5D4E" text-anchor="start" font-weight="400">0.5 PT CATENARY GRIDS · 10–14% OPACITY · CURVES IMPLY A SUSPENSION · CURVES BEHIND TYPE</text>
+<circle cx="800" cy="300" r="90" fill="#FAF8F5" stroke="#14532D" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M 757 282 Q 800 350 843 282" fill="none" stroke="#14532D" stroke-width="6"/><circle cx="757" cy="282" r="5" fill="#CA8A04"/><circle cx="843" cy="282" r="5" fill="#CA8A04"/>
+<text x="800" y="420" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#14532D" text-anchor="middle" font-weight="400">CLEAR FIELD — 1 CATENARY-SPAN</text>
+</svg>

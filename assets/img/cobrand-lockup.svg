@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#FAF8F5"/>
+<!-- deep-skin-frame -->
+<path d="M 40 18 Q 800 78 1560 18" fill="none" stroke="#CA8A04" stroke-width="2"/><path d="M 40 882 Q 800 822 1560 882" fill="none" stroke="#CA8A04" stroke-width="2"/><circle cx="40" cy="18" r="5" fill="#CA8A04"/><circle cx="1560" cy="18" r="5" fill="#CA8A04"/><circle cx="800" cy="48" r="4" fill="#14532D"/>
+<path d="M 40 18 Q 800 78 1560 18" fill="none" stroke="#CA8A04" stroke-width="2"/><path d="M 40 882 Q 800 822 1560 882" fill="none" stroke="#CA8A04" stroke-width="2"/><circle cx="40" cy="18" r="5" fill="#CA8A04"/><circle cx="1560" cy="18" r="5" fill="#CA8A04"/><circle cx="800" cy="48" r="4" fill="#14532D"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#CA8A04">FIG 09.1 — CO-BRAND LOCKUP</text>
+<text x="64" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#14532D" text-anchor="start" font-weight="400">CORRECT — HORIZONTAL</text>
+<path d="M 80 176 Q 115 230 150 176" fill="none" stroke="#14532D" stroke-width="5"/><circle cx="80" cy="176" r="4" fill="#CA8A04"/><circle cx="150" cy="176" r="4" fill="#CA8A04"/>
+<text textLength="300" lengthAdjust="spacingAndGlyphs" x="200" y="222" font-family="Outfit, 'Helvetica Neue', Arial, sans-serif" font-size="96" letter-spacing="-3" fill="#14532D" text-anchor="start" font-weight="700">CANOPY</text>
+<text x="512" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" fill="#14532D">®</text>
+<rect x="560" y="145" width="2" height="90" fill="#14532D"/>
+<text x="561" y="270" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#4A5D4E" text-anchor="middle" font-weight="400">1 PT · 1 PORTAL-HEIGHT</text>
+<rect x="610" y="160" width="70" height="70" fill="none" stroke="#14532D" stroke-width="2"/>
+<text x="700" y="215" font-family="Outfit, 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#14532D" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="64" y="320" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#4A5D4E" text-anchor="start" font-weight="400">CANOPY AT 1.2X · PARTNER AT 1.0X · CANOPY FIRST, ALWAYS</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#14532D" text-anchor="start" font-weight="400">STACKED VARIANT — CANOPY TOP</text>
+<path d="M 65 420 Q 88 456 111 420" fill="none" stroke="#14532D" stroke-width="3"/><circle cx="65" cy="420" r="3" fill="#CA8A04"/><circle cx="111" cy="420" r="3" fill="#CA8A04"/>
+<text x="150" y="446" font-family="Outfit, 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#14532D" text-anchor="start" font-weight="700">CANOPY</text>
+<line x1="64" y1="480" x2="500" y2="480" stroke="#14532D" stroke-width="1"/>
+<rect x="64" y="510" width="48" height="48" fill="none" stroke="#14532D" stroke-width="2"/>
+<text x="130" y="544" font-family="Outfit, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#14532D" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="900" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#CA8A04" text-anchor="start" font-weight="400">EQUAL SIZING — PROHIBITED</text>
+<path d="M 901 420 Q 924 456 947 420" fill="none" stroke="#14532D" stroke-width="3"/><circle cx="901" cy="420" r="3" fill="#CA8A04"/><circle cx="947" cy="420" r="3" fill="#CA8A04"/>
+<text x="980" y="446" font-family="Outfit, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#14532D" text-anchor="start" font-weight="700">CANOPY</text>
+<rect x="1300" y="410" width="40" height="40" fill="none" stroke="#14532D" stroke-width="2"/>
+<text x="1350" y="444" font-family="Outfit, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#14532D" text-anchor="start" font-weight="700">PARTNER</text>
+<line x1="880" y1="400" x2="1536" y2="580" stroke="#CA8A04" stroke-width="4"/>
+<text x="900" y="620" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#CA8A04" text-anchor="start" font-weight="400">PROHIBITED — EQUAL SIZING</text>
+<text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#4A5D4E" text-anchor="start" font-weight="400">MIN. WIDTH 120 PX DIGITAL / 40 MM PRINT · CLEAR SPACE 1 PORTAL-HEIGHT AROUND COMPOSITE</text>
+</svg>
